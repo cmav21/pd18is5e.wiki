@@ -12,7 +12,7 @@ El proposito de este proyecto es desarrollar una herramienta de software la cual
 El avance que se ha realizado respecto a este proyecto es el siguiente:
 
 ## Direccion de proyectos
-Se realizo una EDT que incluye todas las actividades del proyecto y basandonos en ello, se realizo una tabla de precedencia de actividades, en donde se enlistan las actividades con sus respectivos tiempos y la tarea que procede de cada una, una vez realizada la tabla de precedencia tomando en cuenta los tiempos de cada tarea se realizo un diagrama de red de las actividades y una grafica de gantt ademas de una tabla de tiempos y holguras de las tareas representadas en el diagrama de red
+Basandonos en ello, realizamos una EDT que incluye todas las actividades del proyecto y basandonos en ello, se realizo una tabla de precedencia de actividades, en donde se enlistan las actividades con sus respectivos tiempos y la tarea que procede de cada una, una vez realizada la tabla de precedencia tomando en cuenta los tiempos de cada tarea se realizo un diagrama de red de las actividades y una grafica de gantt ademas de una tabla de tiempos y holguras de las tareas representadas en el diagrama de red
 
 ## Interaccion humano computadora(IHC)
 Se crearon personajes los cuales representaban a los usuarios que interactuaran con el software. También se definieron 3 escenarios en los que se define como seria la interaccion del usuario con el software, la funcionalidad que este debe de tener y describir algunos aspectos importantes de su interfaz
