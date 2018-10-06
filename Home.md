@@ -1,4 +1,4 @@
-#  Proyecto integrador
+#  Proyecto integrador: Sistema de gestión para repositorios digitales
 El propósito de este proyecto es desarrollar una herramienta de software la cual nos permita poder manejar repositorios de forma digital, con el objetivo de poder facilitar el acceso, visualización y utilización de una gran cantidad de recursos digitales proporcionados por bibliotecas de la universidad de colima que pretenden brindar mejores servicios de información. Esta aplicación debe de realizar ciertas tareas específicas:
 
 -Clasificar y organizar los anteriormente mencionados recursos digitales para poder encontrar la información de manera más eficaz de acuerdo a su categoría
